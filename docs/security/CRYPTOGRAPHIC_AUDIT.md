@@ -16,8 +16,8 @@
 | Evaluation Layer | Coverage / Status | Audit Confidence Assessment |
 |---|---|---|
 | **First-Party Code (`src/`, `scripts/`)** | **100% Audited** (3 Crypto Primitive(s) Inventoried across JavaScript (4), Python (4)) | 🟢 **HIGH** (Direct AST & SAST verified) |
-| **Third-Party Supply Chain** | **92.6%** (25 of 27 dependencies cataloged) | 🟢 HIGH (Known profiles assimilated) |
-| **Overall Audit Confidence Score** | **92.9%** | 🟢 HIGH (2 unassimilated supply chain dependencies) |
+| **Third-Party Supply Chain** | **89.3%** (25 of 28 dependencies cataloged) | 🟢 HIGH (Known profiles assimilated) |
+| **Overall Audit Confidence Score** | **89.7%** | 🟢 HIGH (3 unassimilated supply chain dependencies) |
 
 | **System OS Inventory** | **Pending Update** | 🟡 **Warning** (Local OS crypto components not yet inventoried) |
 
@@ -48,6 +48,7 @@
 
 | Dependency Name | Version | Package URL (purl) | Status |
 |---|---|---|---|
+| `dependabot/fetch-metadata` | v3.1.0 | `pkg:github/dependabot/fetch-metadata@v3.1.0` | 🟡 Unassimilated (No upstream CBOM) |
 | `blinker` | 1.9.0 | `pkg:pypi/blinker@1.9.0` | 🟡 Unassimilated (No upstream CBOM) |
 | `importlib-metadata` | 3.6.0 | `pkg:pypi/importlib-metadata@3.6.0` | 🟡 Unassimilated (No upstream CBOM) |
 
