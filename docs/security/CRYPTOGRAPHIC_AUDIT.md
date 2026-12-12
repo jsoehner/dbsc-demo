@@ -31,7 +31,7 @@
 |---|---|---|---|---|
 | **`Cryptographic-Key-Material`**<br><sub>Cryptographic-Key-Material</sub> | related-crypto-material / key-material | Asymmetric/KMS-Key | **ML-DSA-65 / SLH-DSA X.509 Certificate & KMS Key Rotation** | First-Party Code (SAST/AST)<br>`static/main.js:12`<br><sub><code>var pem = "-----BEGIN PUBLIC KEY-----\n" +</code></sub> |
 | **`RSA-2048`**<br><sub>RSA-2048</sub> | algorithm / signature | 2048 | **ML-KEM-768 / Kyber (FIPS 203)** | First-Party Code (SAST/AST)<br>`static/main.js:115`<br><sub><code>name: "RSA-PSS",</code></sub><br><br>`static/main.js:191`<br><sub><code>name: "RSA-PSS",</code></sub> |
-| **`cryptography (PyCA OpenSSL Asymmetric Primitives (RSA / ECDSA / Ed25519 / X25519))`**<br><sub>RSA-2048 / ECDSA-P256 / Ed25519 / X25519</sub> | signature / signature | 2048 / 256 | **Migrate asymmetric PKI/JWT workflows to OpenSSL 3.5+ ML-KEM (FIPS 203) and ML-DSA (FIPS 204)** | Assimilated Upstream CBOM: PyCA Cryptography / OpenSSL 3.x EVP Reference CBOM<br>`Dependency: cryptography@50.0.2` |
+| **`cryptography (PyCA OpenSSL Asymmetric Primitives (RSA / ECDSA / Ed25519 / X25519))`**<br><sub>RSA-2048 / ECDSA-P256 / Ed25519 / X25519</sub> | signature / signature | 2048 / 256 | **Migrate asymmetric PKI/JWT workflows to OpenSSL 3.5+ ML-KEM (FIPS 203) and ML-DSA (FIPS 204)** | Assimilated Upstream CBOM: PyCA Cryptography / OpenSSL 3.x EVP Reference CBOM<br>`Dependency: cryptography@51.0.1` |
 | **`pyjwt (JWS Asymmetric Signature Verification (RS256 / ES256))`**<br><sub>RSA-2048 / ECDSA-P256</sub> | signature / signature | 2048 / 256 | **Adopt IETF JOSE Post-Quantum ML-DSA signature algorithms when standardized** | Assimilated Upstream CBOM: PyJWT RFC 7519 JWS Cryptographic Profile<br>`Dependency: pyjwt@2.15.1` |
 
 ### 🔒 Classical Symmetric & Digest Assets
@@ -39,7 +39,7 @@
 | Component Name | Primitive | Key Length | Quantum Resistance Assessment | Provenance / Location(s) |
 |---|---|---|---|---|
 | `SHA-256` | hash | 256 | Quantum-Resistant (Grover's proof) | First-Party Code (SAST/AST)<br>`app.py:84`<br>`app.py:87`<br>`app.py:160`<br>`app.py:163`<br>`static/main.js:118` |
-| `cryptography (PyCA OpenSSL EVP Symmetric & AEAD Suite (AES-256-GCM / ChaCha20-Poly1305 / Fernet))` | block-cipher | 256 | Quantum-Resistant (Grover's proof) | Assimilated Upstream CBOM: PyCA Cryptography / OpenSSL 3.x EVP Reference CBOM<br>`Dependency: cryptography@50.0.2` |
+| `cryptography (PyCA OpenSSL EVP Symmetric & AEAD Suite (AES-256-GCM / ChaCha20-Poly1305 / Fernet))` | block-cipher | 256 | Quantum-Resistant (Grover's proof) | Assimilated Upstream CBOM: PyCA Cryptography / OpenSSL 3.x EVP Reference CBOM<br>`Dependency: cryptography@51.0.1` |
 | `pyjwt (JWS HMAC-SHA256 Token Authentication (HS256))` | mac | 256 | Quantum-Resistant (Grover's proof) | Assimilated Upstream CBOM: PyJWT RFC 7519 JWS Cryptographic Profile<br>`Dependency: pyjwt@2.15.1` |
 
 ### ⚠️ Unassimilated Third-Party Binaries & Cryptographic Blind Spots
